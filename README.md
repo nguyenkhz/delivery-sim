@@ -4,6 +4,10 @@
 
 A simulation of a grocery logistics company. One grocery store supplies five customers with two trucks, and the program decides how the deliveries are made.
 
+## Key question
+
+Can a grocery store use machine learning to predict what its customers will order, and use those predictions to earn more while keeping them happy?
+
 ## Status
 
 - [x] Project setup
