@@ -11,9 +11,11 @@ Can a grocery store use machine learning to predict what its customers will orde
 ## Status
 
 - [x] Project setup
+- [x] Customer demand: which days they order, and how many boxes
+- [x] Relationship scores and reorders
+- [x] Automatic tests for the customer rules
 - [ ] Thin slice: a simple version that runs from start to finish
-- [ ] Customer demand
-- [ ] Late fees and relationship scores
+- [ ] Late fees
 - [ ] Routes and traffic
 - [ ] Demand prediction
 - [ ] API between the world and the store
@@ -37,10 +39,31 @@ Pending.
 ## Stack
 
 [![Python 3.14](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://docs.python.org/3.14/)
+[![pytest](https://img.shields.io/badge/pytest-9.2-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
 
 ## How to run it
 
-Pending.
+These commands are for Linux, macOS or WSL.
+
+```bash
+git clone https://github.com/nguyenkhz/delivery-sim.git
+cd delivery-sim
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Print one week of customer orders:
+
+```bash
+python world/customer.py
+```
+
+Run the tests:
+
+```bash
+python -m pytest
+```
 
 ## What broke and what I learned
 
@@ -49,4 +72,3 @@ Pending.
 ## Roadmap
 
 Pending.
-
